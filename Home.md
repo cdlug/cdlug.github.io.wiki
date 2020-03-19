@@ -1,1 +1,1 @@
-Welcome to the cdlug.github.io wiki!
+~~欢迎加入 NHK~~欢迎来到 CDLUG
