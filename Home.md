@@ -1,1 +1,1 @@
-~~欢迎加入 NHK~~欢迎来到 CDLUG
+## 欢迎来到成都 Linux 用户小组Welcome to CDLUG
